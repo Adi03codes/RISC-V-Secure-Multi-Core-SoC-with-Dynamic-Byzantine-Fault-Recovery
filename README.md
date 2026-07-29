@@ -1,3 +1,7 @@
+<img width="356" height="233" alt="jio" src="https://github.com/user-attachments/assets/ef71a98e-84df-47ee-abb4-75d96f8e729f" />
+
+
+
 # RISC-V-Secure-Multi-Core-SoC-with-Dynamic-Byzantine-Fault-Recovery
 
 
@@ -184,7 +188,9 @@ run -all
 
 ## FPGA Implementation
 
-Target Platform (Example)
+<img width="368" height="125" alt="jio" src="https://github.com/user-attachments/assets/33cc7752-d689-427a-b8fe-3d7db08cb662" />
+
+Target Platform
 
 - Xilinx Artix-7
 - Xilinx Zynq-7000
