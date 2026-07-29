@@ -166,8 +166,8 @@ The processor incorporates several hardware security mechanisms:
 ---
 
 ## Simulation
+<img width="397" height="209" alt="jio" src="https://github.com/user-attachments/assets/59034fe7-a094-40b4-9bbf-878c49fcc6a3" />
 
-Example simulation flow:
 
 ```bash
 # Compile RTL
@@ -185,6 +185,9 @@ run -all
 ```
 
 ---
+
+<img width="337" height="108" alt="jio" src="https://github.com/user-attachments/assets/1c493cd0-5f44-4b43-931d-521c54dc2112" />
+
 
 ## FPGA Implementation
 
@@ -209,7 +212,8 @@ Target Platform
 - Hardware Security Research
 - RISC-V Education
 
----
+![Uploading jio.png…]()
+
 
 ## Future Enhancements
 
